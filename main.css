@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 69px 100px;
+}
+.links{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.search img{
+    width: 453px;
+}
+a{
+    text-decoration: none;
+    font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+color: #274C5B;
+line-height: 100%;
+letter-spacing: 0%;
+}
+section{
+    background-image: url(./sectbackround.png);
+    height: 898px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.secttext{
+display: flex;
+flex-direction: column;
+gap: 30px;
+    padding-top: 210px;
+    margin-left: 950px;
+}
+h1{
+    font-family: Roboto;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 70px;
+color: #274C5B;
+line-height: 100%;
+letter-spacing: 0%;
+}
+p{
+    font-family: Open Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 18px;
+color: #525C60;
+line-height: 165%;
+letter-spacing: 0%;
+}
+button{
+    border: none;
+    width: 275;
+height: 79;
+background-color: #274C5B;
+opacity: 1;
+gap: 10px;
+padding-top: 28px;
+padding-right: 49px;
+padding-bottom: 28px;
+padding-left: 46px;
+border-radius: 16px;
+}
+span{
+font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color: #525C60;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: right;
+}
+h6{
+    font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+color: #274C5B;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: right;
+}
+h3{
+    font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+color: #274C5B;
+line-height: 100%;
+letter-spacing: 0%;
+}
+footer{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 90px;
+    padding: 100px;
+}
+.contact{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.contact2{
+    text-align: end;
+        display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.contact1{
+    text-align: start;
+        /* display: flex;
+    flex-direction: column;
+    gap: 32px; */
+}
+.end{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+padding: 22px;
+}
